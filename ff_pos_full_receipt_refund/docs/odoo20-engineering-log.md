@@ -1,0 +1,15 @@
+# Odoo 20 Engineering Log
+
+## 2026-11-30 — POS full receipt refund
+
+- **Version:** `20.0.1.0.1`
+- **Requirement:** Start one POS refund with all quantities still refundable on the selected receipt.
+- **Evidence:** Inspected Odoo 20 `TicketScreen`, `PosOrderLineRefund`, `pos.order.line.isValidForRefund`, and the standard refund construction and payment navigation.
+- **Decision:** Add a confirmation-gated ticket-screen action, populate the same refund detail objects used by the standard UI, and call the native `onClickRefund()` flow. Preserve remaining-quantity calculations and combo-parent behavior.
+- **Integrity guard:** Do not start another full refund while any line on the receipt is already linked to a draft refund.
+- **Core compatibility:** No backend model, accounting, inventory, or payment logic is overridden. The addon only adds a TicketScreen action, populates Odoo's native `PosOrderLineRefund` UI state, and delegates refund order creation, linking, payment, and synchronization to `TicketScreen.onClickRefund()` and the standard POS models.
+- **Translations:** Added Arabic translations for the button, confirmation, and all guard messages in `i18n/ar.po`. Verified Odoo 20's web translation loader resolves all 9 entries for `ar_001`.
+- **Tests:** Added a POS browser tour and backend assertions. On a disposable Odoo 20 database, the tour paid a two-product receipt, processed a standard partial refund, then started the full-receipt refund; it verified that the remaining quantity was selected, completed payment, and asserted both native refund orders and combined quantities in the backend. Added an automated Arabic translation-loader test.
+- **Apps package:** Added an addon icon, a cover image, an HTML presentation page, and two screenshots captured from the real Odoo 20 browser tour. The single-addon repository layout is the addon folder nested under a dedicated repository, on branch `20.0`.
+- **Verification result:** `2 tests; 0 failed; 0 errors` on database `ff_pos_full_refund_test_20261130` using Odoo 20 source, including the final Apps package version.
+- **Boundary:** POS packaging/custom discount interactions and real hardware stock/accounting outcomes were not part of this focused test. The training database has an active POS payment screen, so its module translation upgrade remains pending until a safe moment; production was not changed.

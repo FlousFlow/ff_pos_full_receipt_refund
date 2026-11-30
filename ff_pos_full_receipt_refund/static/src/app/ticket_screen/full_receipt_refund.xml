@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="ff_pos_full_receipt_refund.TicketScreen"
+       t-inherit="point_of_sale.TicketScreen"
+       t-inherit-mode="extension">
+        <xpath expr="//ActionpadWidget" position="before">
+            <button t-if="this.hasRefundableLines(this.getSelectedOrder())"
+                    class="btn btn-secondary btn-lg w-100"
+                    t-on-click="this.onClickRefundFullReceipt">
+                <i class="oi oi-fw me-2" data-icon="undo"/>
+                <span>Return Full Receipt</span>
+            </button>
+        </xpath>
+    </t>
+</templates>

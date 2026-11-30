@@ -1,0 +1,69 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#  * ff_pos_full_receipt_refund
+#. module: ff_pos_full_receipt_refund
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"PO-Revision-Date: 2026-11-30 13:05+0200\n"
+"Last-Translator: FlousFlow <support@flousflow.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.xml:0
+msgid "Return Full Receipt"
+msgstr "إرجاع كامل الإيصال"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "Nothing to Refund"
+msgstr "لا توجد كميات للمرتجع"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "This receipt has no remaining quantities to refund."
+msgstr "لا توجد كميات متبقية قابلة للإرجاع في هذا الإيصال."
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "Refund Already in Progress"
+msgstr "يوجد مرتجع قيد التنفيذ"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "This receipt already has a draft refund. Finish or cancel that refund before starting a full receipt refund."
+msgstr "يوجد مرتجع مسودة لهذا الإيصال. أكمل هذا المرتجع أو ألغِه قبل بدء مرتجع كامل للإيصال."
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "Refund the Entire Receipt?"
+msgstr "هل تريد إرجاع الإيصال بالكامل؟"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "This will select every remaining refundable quantity, including quantities left after earlier partial refunds. You can review the refund order before validating its payment."
+msgstr "سيتم تحديد كل الكميات المتبقية القابلة للإرجاع، بما فيها الكميات المتبقية بعد المرتجعات الجزئية السابقة. يمكنك مراجعة أمر المرتجع قبل اعتماد دفعه."
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "Continue to Refund"
+msgstr "متابعة إلى المرتجع"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "Cancel"
+msgstr "إلغاء"

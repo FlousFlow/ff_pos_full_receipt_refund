@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>POS Full Receipt Refund</title></head>
+<body style="font-family:Arial,sans-serif;color:#33263c;line-height:1.6;max-width:1100px;margin:0 auto;padding:24px">
+<header style="background:#392d46;color:#fff;padding:32px;border-radius:12px"><h1>POS Full Receipt Refund</h1><p>Odoo 20 · Point of Sale</p><p>Start one refund for every quantity that remains refundable on a selected receipt.</p></header>
+<section><h2>How it works</h2><ul><li>Select a paid receipt from the standard POS ticket screen.</li><li>Choose <b>Return Full Receipt</b> and confirm.</li><li>Review the refund order and complete it using Odoo's standard payment screen.</li><li>Previously refunded quantities are excluded; only remaining quantities are selected.</li></ul></section>
+<section><h2>Built on Odoo's standard flow</h2><p>The addon adds a confirmation-gated ticket screen action. Odoo's native refund flow creates and links refund lines and handles payment and synchronization. No Odoo core files are modified.</p></section>
+<section><h2>Ticket screen</h2><p>The action is available beside the standard POS ticket controls for eligible receipts.</p><img src="images/ticket_screen.png" alt="POS ticket screen with Return Full Receipt action" style="width:100%;border:1px solid #ddd;border-radius:8px"></section>
+<section><h2>Remaining quantities</h2><p>After a partial refund, the full receipt action selects only the quantities still eligible for refund.</p><img src="images/remaining_quantities.png" alt="Refund order showing remaining quantities" style="width:100%;border:1px solid #ddd;border-radius:8px"></section>
+<section><h2>Compatibility</h2><p>Odoo 20 · Point of Sale · LGPL-3</p><p>Requires a synchronized receipt. An existing draft refund must be completed or cancelled first.</p></section>
+</body></html>
