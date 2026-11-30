@@ -7,7 +7,7 @@
 - **Implementation:** Extend the standard `TicketScreen._getSearchFields()` registry with a `Product` filter backed by `pos.order.line.full_product_name`; the existing standard search RPC applies the resulting domain to `pos.order`.
 - **Translations:** Added the Arabic label `Product` → `المنتج` and included it in the translation-loader test.
 - **Tests:** Updated the POS browser tour to find receipt `001` by `Desk Pad`, then continue the partial and full receipt refund workflow. Odoo 20 test run completed with `4 tests; 0 failed; 0 errors`; browser tour succeeded.
-- **Deployment:** Not deployed for this change yet. Check POS sessions before upgrading either database; the training database previously had an open cashier session.
+- **Deployment:** Upgraded `aghsan_test` first, verified the open session's two draft orders remained in PostgreSQL, then upgraded `aghsan`. Restarted the separate training service after its registry update. Both databases report `20.0.1.0.2`; `odoo` and `odoo-test` are active, login routes return HTTP 200, and POS production assets are served. Verified the Arabic web translation resolves to `المنتج` in both database runtimes. Verified post-upgrade database and matching filestore backups are present under `/opt/odoo/backups`.
 
 ## 2026-11-30 — POS full receipt refund
 
