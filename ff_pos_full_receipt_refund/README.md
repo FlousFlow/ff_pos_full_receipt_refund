@@ -8,6 +8,7 @@ Adds a **Return Full Receipt** action to the POS ticket screen. The cashier can 
 - Asks for confirmation before selecting the remaining quantities.
 - Refuses to start while a draft refund is already linked to the receipt.
 - Keeps combo quantities aligned with their parent line.
+- Adds product-name search to the standard POS ticket search filters.
 - Continues through Odoo's native refund order, payment, stock, and accounting flow; the addon does not create stock moves or accounting entries itself.
 - Cashier reviews the refund order and validates its payment through the standard POS payment screen.
 

@@ -7,6 +7,20 @@ import { makeAwaitable } from "@point_of_sale/app/utils/make_awaitable_dialog";
 import { TicketScreen } from "@point_of_sale/app/screens/ticket_screen/ticket_screen";
 
 patch(TicketScreen.prototype, {
+    _getSearchFields() {
+        const fields = super._getSearchFields(...arguments);
+        fields.PRODUCT = {
+            repr: (order) =>
+                order.lines
+                    .map((line) => line.full_product_name)
+                    .filter(Boolean)
+                    .join(", "),
+            displayName: _t("Product"),
+            modelFields: ["lines.full_product_name"],
+        };
+        return fields;
+    },
+
     hasRefundableLines(order) {
         return Boolean(order?.getOrderlines()?.some((line) => line.isValidForRefund));
     },

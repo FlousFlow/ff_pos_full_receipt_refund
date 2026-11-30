@@ -67,3 +67,9 @@ msgstr "متابعة إلى المرتجع"
 #: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
 msgid "Cancel"
 msgstr "إلغاء"
+
+#. module: ff_pos_full_receipt_refund
+#. odoo-javascript
+#: code:addons/ff_pos_full_receipt_refund/static/src/app/ticket_screen/full_receipt_refund.js:0
+msgid "Product"
+msgstr "المنتج"

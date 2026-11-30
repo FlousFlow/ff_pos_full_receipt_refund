@@ -19,6 +19,8 @@ registry.category("web_tour.tours").add("full_receipt_refund_tour", {
             FeedbackScreen.isShown(),
             FeedbackScreen.clickNextOrder(),
             ...ProductScreen.clickRefund(),
+            TicketScreen.search("Product", "Desk Pad"),
+            TicketScreen.nthRowContains(1, "001"),
             TicketScreen.selectOrder("001"),
             ProductScreen.clickNumpad("1"),
             TicketScreen.confirmRefund(),

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     "name": "POS Full Receipt Refund",
-    "version": "20.0.1.0.1",
+    "version": "20.0.1.0.2",
     "category": "Sales/Point of Sale",
     "summary": "Start a POS refund for all remaining refundable quantities at once",
     "description": """

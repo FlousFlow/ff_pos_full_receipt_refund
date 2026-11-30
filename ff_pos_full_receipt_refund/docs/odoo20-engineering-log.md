@@ -1,5 +1,14 @@
 # Odoo 20 Engineering Log
 
+## 2026-11-30 — Search POS receipts by product
+
+- **Version:** `20.0.1.0.2`
+- **Requirement:** Add product-name search to the standard POS ticket search screen.
+- **Implementation:** Extend the standard `TicketScreen._getSearchFields()` registry with a `Product` filter backed by `pos.order.line.full_product_name`; the existing standard search RPC applies the resulting domain to `pos.order`.
+- **Translations:** Added the Arabic label `Product` → `المنتج` and included it in the translation-loader test.
+- **Tests:** Updated the POS browser tour to find receipt `001` by `Desk Pad`, then continue the partial and full receipt refund workflow. Odoo 20 test run completed with `4 tests; 0 failed; 0 errors`; browser tour succeeded.
+- **Deployment:** Not deployed for this change yet. Check POS sessions before upgrading either database; the training database previously had an open cashier session.
+
 ## 2026-11-30 — POS full receipt refund
 
 - **Version:** `20.0.1.0.1`
